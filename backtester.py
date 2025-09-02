@@ -12,7 +12,7 @@ class PortfolioManagement():
         self.strategys = []
         self.formal = formal  # 策略是否正式啟動
 
-    def genrate_strategys(self):
+    def generate_strategys(self):
         strategy_names = []
         for symbol in self.symbols:
             data = {
@@ -39,7 +39,7 @@ class PortfolioManagement():
             1. read from order file
 
         """
-        self.genrate_strategys()
+        self.generate_strategys()
         for strategy in self.strategys:
             strategy.run(fakeMode=True)
 
