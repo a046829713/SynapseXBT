@@ -16,10 +16,7 @@ class PortfolioManagement():
         )
         self.strategys = []
         self.formal = formal  # 策略是否正式啟動
-
         self._backTestInfoMap = {}
-
-
         self.report_info = {}
 
     def generate_strategys(self):
